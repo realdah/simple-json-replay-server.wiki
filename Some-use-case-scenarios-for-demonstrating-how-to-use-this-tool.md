@@ -2,7 +2,7 @@ For example, we have a login page which will call some restful apis for validati
 
 In order to be able to verify all possible scenarios, we can create a few JSON responses
 
-1.  Successful Response
+1.  **Successful Response**
 <pre>
 {
     "request" : {
@@ -45,7 +45,7 @@ Test slow network response (you just need to give user name and password both ex
     }
 }
 </pre>
-2. Wrong Password Response
+2. **Wrong Password Response**
 <pre>
 {
     "request" : {
@@ -66,7 +66,7 @@ Test slow network response (you just need to give user name and password both ex
     }
 }
 </pre>
-3. Password need to be reset scenario
+3. **Password need to be reset scenario**
 <pre>
 {
     "request" : {
@@ -87,7 +87,7 @@ Test slow network response (you just need to give user name and password both ex
     }
 }
 </pre>
-4. Account is locked scenario
+4. **Account is locked scenario**
 <pre>
 {
     "request" : {
@@ -108,7 +108,7 @@ Test slow network response (you just need to give user name and password both ex
     }
 }
 </pre>
-5. Service return 500 error
+5. **Service return 500 error**
 <pre>
 {
     "request" : {
@@ -123,7 +123,7 @@ Test slow network response (you just need to give user name and password both ex
     }
 }
 </pre>
-6. You can even test when service side down and return 404
+6. **You can even test when service side down and return 404**
 <pre>
 {
     "request" : {
@@ -139,8 +139,8 @@ Test slow network response (you just need to give user name and password both ex
 }
 </pre>
 
-And a lot of more scenarios...
+**And a lot of more scenarios...**
 
-Note: I simply used a single field of user name to fire all these scenarios, but you can obviously use some other ways to match, for example, always use same user name for positive test cases while matching with different password to create different scenarios, then another user name for all negative test cases.
+> Note: I simply used a single field of user name to fire all these scenarios, but you can obviously use some other ways to match, for example, always use same user name for positive test cases while matching with different password to create different scenarios, then another user name for all negative test cases.
 
 With this mock server, you don't have to rely on the server implementation, then you can always easily test all these possible scenarios in UI side.
