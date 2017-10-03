@@ -3,7 +3,7 @@ For example, we have a login page which will call some restful apis for validati
 In order to be able to verify all possible scenarios, we can create a few JSON responses
 
 1.  Successfully Response
-`
+<pre>
 {
     "request" : {
         "path": "user/login",
@@ -21,10 +21,9 @@ In order to be able to verify all possible scenarios, we can create a few JSON r
         }
     }
 }
-`
-
+</pre>
 2. Wrong Password Response
-`
+<pre>
 {
     "request" : {
         "path": "user/login",
@@ -43,10 +42,9 @@ In order to be able to verify all possible scenarios, we can create a few JSON r
         }
     }
 }
-`
-
+</pre>
 3. Password need to be reset scenario
-`
+<pre>
 {
     "request" : {
         "path": "user/login",
@@ -65,10 +63,9 @@ In order to be able to verify all possible scenarios, we can create a few JSON r
         }
     }
 }
-`
-
+</pre>
 4. Account is locked scenario
-`
+<pre>
 {
     "request" : {
         "path": "user/login",
@@ -87,7 +84,7 @@ In order to be able to verify all possible scenarios, we can create a few JSON r
         }
     }
 }
-`
+</pre>
 
 And a lot of more scenarios...
 
