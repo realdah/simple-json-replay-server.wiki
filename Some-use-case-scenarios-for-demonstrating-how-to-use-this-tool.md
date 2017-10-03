@@ -2,7 +2,7 @@ For example, we have a login page which will call some restful apis for validati
 
 In order to be able to verify all possible scenarios, we can create a few JSON responses
 
-1.  Successfully Response
+1.  Successful Response
 <pre>
 {
     "request" : {
