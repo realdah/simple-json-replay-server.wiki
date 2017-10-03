@@ -22,6 +22,29 @@ In order to be able to verify all possible scenarios, we can create a few JSON r
     }
 }
 </pre>
+
+Test slow network response (you just need to give user name and password both exactly matching the mock data, because it has one more matching than above case, so it will return this one instead of above mock data.
+<pre>
+{
+    "request" : {
+        "path": "user/login",
+        "method" : "post",
+        "body" : {
+            "userName" : "test",
+            "password: : "slow network"
+        }
+    },
+    "response" : {
+        "status" : 200,
+        "delay" : 2000,  //delay 2 seconds, so that you can enjoy testing your animation.
+        "data" : {
+            "result" : {
+                "success": true
+            }
+        }
+    }
+}
+</pre>
 2. Wrong Password Response
 <pre>
 {
@@ -82,6 +105,36 @@ In order to be able to verify all possible scenarios, we can create a few JSON r
                 "code" : 333
             }
         }
+    }
+}
+</pre>
+5. Service return 500 error
+<pre>
+{
+    "request" : {
+        "path": "user/login",
+        "method" : "post",
+        "body" : {
+            "userName" : "500Error"
+        }
+    },
+    "response" : {
+        "status" : 500
+    }
+}
+</pre>
+6. You can even test when service side down and return 404
+<pre>
+{
+    "request" : {
+        "path": "user/login",
+        "method" : "post",
+        "body" : {
+            "userName" : "404Error"
+        }
+    },
+    "response" : {
+        "status" : 404
     }
 }
 </pre>
