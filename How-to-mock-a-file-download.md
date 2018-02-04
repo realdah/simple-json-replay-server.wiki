@@ -24,3 +24,9 @@ One of best practices is that you will organize your specific download mock data
 
 
 downloadFilename is the name that used for attachment, and you will see this name when download in the browser.
+
+
+
+** What if you just want a static file server? **
+If you just want some images or html files to be served, you don't need to use this mock server, instead, simply put your assets under your angular project assets folder, and it will do the job for you.
+Assets are not MOCK DATA, they are part of application production code.
