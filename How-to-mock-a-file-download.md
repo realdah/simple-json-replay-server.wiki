@@ -18,7 +18,8 @@
 }
 ````
 
-** Please note: **
+**Please note:**
+
 Your original download file should be put to relative path to your mock configuration files.
 One of best practices is that you will organize your specific download mock data into a separate folder, then you can have either just one configuration and one file or have multiple mock data configurations and multiple sample download files. 
 
@@ -27,6 +28,7 @@ downloadFilename is the name that used for attachment, and you will see this nam
 
 
 
-** What if you just want a static file server? **
+**What if you just want a static file server?**
+
 If you just want some images or html files to be served, you don't need to use this mock server, instead, simply put your assets under your angular project assets folder, and it will do the job for you.
 Assets are not MOCK DATA, they are part of application production code.
